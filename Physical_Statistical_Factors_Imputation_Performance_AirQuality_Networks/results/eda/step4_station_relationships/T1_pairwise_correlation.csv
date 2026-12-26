@@ -1,0 +1,4 @@
+pair,distance_mi,n_hours,pearson_hourly,spearman_hourly,pearson_daily,pearson_DJF,pearson_MAM,pearson_JJA,pearson_SON
+0032–1069,13.8,14874,0.746,0.694,0.949,0.638,0.778,0.804,0.637
+0059–1069,18.2,15293,0.701,0.647,0.941,0.615,0.761,0.745,0.529
+0032–0059,24.9,15974,0.716,0.656,0.937,0.584,0.772,0.768,0.573

@@ -1,0 +1,136 @@
+station,condition,variable,spearman,n_hours
+Station 1,All hours,Temperature,0.2603,16418
+Station 1,All hours,Dew point,0.2998,16418
+Station 1,All hours,Relative humidity,0.0768,16418
+Station 1,All hours,Surface pressure,-0.181,16418
+Station 1,All hours,Wind speed,-0.0729,16418
+Station 1,All hours,u10 (eastward),-0.0128,16418
+Station 1,All hours,v10 (northward),0.2903,16418
+Station 1,All hours,Boundary-layer height,0.067,16418
+Station 1,All hours,Precipitation,0.0237,16418
+Station 1,Day (10-16 local),Temperature,0.4271,4640
+Station 1,Day (10-16 local),Dew point,0.407,4640
+Station 1,Day (10-16 local),Relative humidity,0.0618,4640
+Station 1,Day (10-16 local),Surface pressure,-0.3353,4640
+Station 1,Day (10-16 local),Wind speed,-0.0342,4640
+Station 1,Day (10-16 local),u10 (eastward),-0.0887,4640
+Station 1,Day (10-16 local),v10 (northward),0.373,4640
+Station 1,Day (10-16 local),Boundary-layer height,0.2294,4640
+Station 1,Day (10-16 local),Precipitation,-0.0199,4640
+Station 1,Night (19-05 local),Temperature,0.1647,7665
+Station 1,Night (19-05 local),Dew point,0.1801,7665
+Station 1,Night (19-05 local),Relative humidity,0.1054,7665
+Station 1,Night (19-05 local),Surface pressure,-0.141,7665
+Station 1,Night (19-05 local),Wind speed,-0.1168,7665
+Station 1,Night (19-05 local),u10 (eastward),-0.0244,7665
+Station 1,Night (19-05 local),v10 (northward),0.2383,7665
+Station 1,Night (19-05 local),Boundary-layer height,-0.0861,7665
+Station 1,Night (19-05 local),Precipitation,-0.0222,7665
+Station 1,Low wind (< median),Temperature,0.1667,8253
+Station 1,Low wind (< median),Dew point,0.1622,8253
+Station 1,Low wind (< median),Relative humidity,0.0745,8253
+Station 1,Low wind (< median),Surface pressure,-0.1218,8253
+Station 1,Low wind (< median),Wind speed,0.0067,8253
+Station 1,Low wind (< median),u10 (eastward),-0.0274,8253
+Station 1,Low wind (< median),v10 (northward),0.2006,8253
+Station 1,Low wind (< median),Boundary-layer height,0.0714,8253
+Station 1,Low wind (< median),Precipitation,-0.0145,8253
+Station 1,High wind (>= median),Temperature,0.4227,8165
+Station 1,High wind (>= median),Dew point,0.4315,8165
+Station 1,High wind (>= median),Relative humidity,0.1124,8165
+Station 1,High wind (>= median),Surface pressure,-0.3459,8165
+Station 1,High wind (>= median),Wind speed,-0.1182,8165
+Station 1,High wind (>= median),u10 (eastward),-0.1171,8165
+Station 1,High wind (>= median),v10 (northward),0.3948,8165
+Station 1,High wind (>= median),Boundary-layer height,0.1122,8165
+Station 1,High wind (>= median),Precipitation,0.012,8165
+Station 2,All hours,Temperature,0.3486,16896
+Station 2,All hours,Dew point,0.3599,16896
+Station 2,All hours,Relative humidity,0.0667,16896
+Station 2,All hours,Surface pressure,-0.2654,16896
+Station 2,All hours,Wind speed,-0.0168,16896
+Station 2,All hours,u10 (eastward),-0.0464,16896
+Station 2,All hours,v10 (northward),0.2955,16896
+Station 2,All hours,Boundary-layer height,0.1167,16896
+Station 2,All hours,Precipitation,0.0223,16896
+Station 2,Day (10-16 local),Temperature,0.4968,4860
+Station 2,Day (10-16 local),Dew point,0.4608,4860
+Station 2,Day (10-16 local),Relative humidity,0.0879,4860
+Station 2,Day (10-16 local),Surface pressure,-0.3732,4860
+Station 2,Day (10-16 local),Wind speed,-0.056,4860
+Station 2,Day (10-16 local),u10 (eastward),-0.0893,4860
+Station 2,Day (10-16 local),v10 (northward),0.3651,4860
+Station 2,Day (10-16 local),Boundary-layer height,0.272,4860
+Station 2,Day (10-16 local),Precipitation,0.0095,4860
+Station 2,Night (19-05 local),Temperature,0.2868,7820
+Station 2,Night (19-05 local),Dew point,0.2953,7820
+Station 2,Night (19-05 local),Relative humidity,0.1195,7820
+Station 2,Night (19-05 local),Surface pressure,-0.2291,7820
+Station 2,Night (19-05 local),Wind speed,0.0212,7820
+Station 2,Night (19-05 local),u10 (eastward),-0.0853,7820
+Station 2,Night (19-05 local),v10 (northward),0.259,7820
+Station 2,Night (19-05 local),Boundary-layer height,0.035,7820
+Station 2,Night (19-05 local),Precipitation,-0.0045,7820
+Station 2,Low wind (< median),Temperature,0.2766,8548
+Station 2,Low wind (< median),Dew point,0.2437,8548
+Station 2,Low wind (< median),Relative humidity,0.0818,8548
+Station 2,Low wind (< median),Surface pressure,-0.1763,8548
+Station 2,Low wind (< median),Wind speed,-0.0172,8548
+Station 2,Low wind (< median),u10 (eastward),-0.0255,8548
+Station 2,Low wind (< median),v10 (northward),0.1425,8548
+Station 2,Low wind (< median),Boundary-layer height,0.1196,8548
+Station 2,Low wind (< median),Precipitation,0.0068,8548
+Station 2,High wind (>= median),Temperature,0.4796,8348
+Station 2,High wind (>= median),Dew point,0.4774,8348
+Station 2,High wind (>= median),Relative humidity,0.0971,8348
+Station 2,High wind (>= median),Surface pressure,-0.3909,8348
+Station 2,High wind (>= median),Wind speed,-0.0609,8348
+Station 2,High wind (>= median),u10 (eastward),-0.1074,8348
+Station 2,High wind (>= median),v10 (northward),0.4051,8348
+Station 2,High wind (>= median),Boundary-layer height,0.1497,8348
+Station 2,High wind (>= median),Precipitation,-0.0045,8348
+Station 3,All hours,Temperature,0.1434,15759
+Station 3,All hours,Dew point,0.2461,15759
+Station 3,All hours,Relative humidity,0.1451,15759
+Station 3,All hours,Surface pressure,-0.0972,15759
+Station 3,All hours,Wind speed,-0.1318,15759
+Station 3,All hours,u10 (eastward),0.1271,15759
+Station 3,All hours,v10 (northward),0.1491,15759
+Station 3,All hours,Boundary-layer height,-0.0231,15759
+Station 3,All hours,Precipitation,0.0312,15759
+Station 3,Day (10-16 local),Temperature,0.4046,4559
+Station 3,Day (10-16 local),Dew point,0.3561,4559
+Station 3,Day (10-16 local),Relative humidity,0.042,4559
+Station 3,Day (10-16 local),Surface pressure,-0.2823,4559
+Station 3,Day (10-16 local),Wind speed,-0.0548,4559
+Station 3,Day (10-16 local),u10 (eastward),-0.0181,4559
+Station 3,Day (10-16 local),v10 (northward),0.289,4559
+Station 3,Day (10-16 local),Boundary-layer height,0.1925,4559
+Station 3,Day (10-16 local),Precipitation,-0.0453,4559
+Station 3,Night (19-05 local),Temperature,0.1211,7288
+Station 3,Night (19-05 local),Dew point,0.1491,7288
+Station 3,Night (19-05 local),Relative humidity,0.1051,7288
+Station 3,Night (19-05 local),Surface pressure,-0.148,7288
+Station 3,Night (19-05 local),Wind speed,-0.1196,7288
+Station 3,Night (19-05 local),u10 (eastward),0.0172,7288
+Station 3,Night (19-05 local),v10 (northward),0.1445,7288
+Station 3,Night (19-05 local),Boundary-layer height,-0.13,7288
+Station 3,Night (19-05 local),Precipitation,-0.008,7288
+Station 3,Low wind (< median),Temperature,0.13,7889
+Station 3,Low wind (< median),Dew point,0.1044,7889
+Station 3,Low wind (< median),Relative humidity,0.0291,7889
+Station 3,Low wind (< median),Surface pressure,-0.1128,7889
+Station 3,Low wind (< median),Wind speed,-0.0177,7889
+Station 3,Low wind (< median),u10 (eastward),0.089,7889
+Station 3,Low wind (< median),v10 (northward),0.0915,7889
+Station 3,Low wind (< median),Boundary-layer height,-0.0146,7889
+Station 3,Low wind (< median),Precipitation,-0.064,7889
+Station 3,High wind (>= median),Temperature,0.3568,7870
+Station 3,High wind (>= median),Dew point,0.3781,7870
+Station 3,High wind (>= median),Relative humidity,0.1065,7870
+Station 3,High wind (>= median),Surface pressure,-0.2953,7870
+Station 3,High wind (>= median),Wind speed,-0.123,7870
+Station 3,High wind (>= median),u10 (eastward),-0.0768,7870
+Station 3,High wind (>= median),v10 (northward),0.3075,7870
+Station 3,High wind (>= median),Boundary-layer height,0.0683,7870
+Station 3,High wind (>= median),Precipitation,0.0086,7870

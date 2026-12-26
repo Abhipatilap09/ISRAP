@@ -1,0 +1,4 @@
+station,ADF_statistic,ADF_p,stationary_5pct,monthly_mean_trend_per_year,trend_p,daily_mean_sd,days_used,highest_daily_mean,date_of_highest
+0032,-11.4205,0.0,True,-0.2616,0.7728,5.2652,697,36.875,2022-06-17
+0059,-10.5249,0.0,True,-0.0386,0.9679,5.0058,718,35.2333,2022-06-16
+1069,-10.1799,0.0,True,-0.1158,0.9197,5.107,666,45.4583,2023-01-01

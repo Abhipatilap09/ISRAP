@@ -1,0 +1,26 @@
+
+# intermediate figures of the EDA pipeline (the paper figures are in figures/)
+**/results/eda/**/*.png
+
+# per-seed fills of the final imputation (results/final/raw/) and smoke tests
+**/results/final/raw/
+*_quick.csv
+
+# runs, caches, editors
+logs/
+*.log
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# release bookkeeping
+_original_snapshot.txt
+RELEASE_PLAN.md
+_verify/

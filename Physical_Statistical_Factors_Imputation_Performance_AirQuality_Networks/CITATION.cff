@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Physical and Statistical Factors Governing Imputation Performance in Air Quality Monitoring Networks"
+type: software
+authors:
+  - given-names: Abhishek
+    family-names: Patil
+    affiliation: "The University of Texas at San Antonio"
+  - given-names: Kiran
+    family-names: Bhaganagar
+    affiliation: "The University of Texas at San Antonio"
+  - given-names: Ke
+    family-names: Yang
+    affiliation: "The University of Texas at San Antonio"
+keywords:
+  - PM2.5
+  - air quality
+  - missing data imputation
+  - deep learning
+  - ERA5
+  - EPA AQS
+preferred-citation:
+  type: article
+  title: "Physical and Statistical Factors Governing Imputation Performance in Air Quality Monitoring Networks"
+  authors:
+    - given-names: Abhishek
+      family-names: Patil
+      affiliation: "The University of Texas at San Antonio"
+    - given-names: Kiran
+      family-names: Bhaganagar
+      affiliation: "The University of Texas at San Antonio"
+    - given-names: Ke
+      family-names: Yang
+      affiliation: "The University of Texas at San Antonio"
+  notes: "Manuscript in preparation; journal, year and DOI to be added on publication."

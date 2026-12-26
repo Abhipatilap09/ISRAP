@@ -1,0 +1,4 @@
+site_number,peak_hour,peak,trough_hour,trough,amplitude,amplitude_pct_of_mean
+0032,10,11.31,18,6.27,5.04,57.92
+0059,9,8.75,19,6.12,2.63,36.45
+1069,8,13.62,18,4.68,8.94,99.61

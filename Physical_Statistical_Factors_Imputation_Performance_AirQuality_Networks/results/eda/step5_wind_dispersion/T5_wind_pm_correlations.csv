@@ -1,0 +1,4 @@
+station,n,spearman_wind_speed,spearman_u10_eastward,spearman_v10_northward,spearman_BLH,spearman_ventilation,pearson_log_ventilation,circular_linear_r_direction,spearman_anomaly_wind_speed,spearman_anomaly_v10_northward,spearman_anomaly_log_BLH,spearman_anomaly_log_ventilation,spearman_daily_v10_northward,spearman_daily_BLH,mean_pm_ws_lt2,mean_pm_ws_ge5
+0032,16418,-0.073,-0.013,0.29,0.067,0.019,0.032,0.286,-0.098,0.25,-0.108,-0.107,0.443,0.174,8.407,7.344
+0059,16896,-0.017,-0.046,0.295,0.117,0.082,0.088,0.273,-0.029,0.22,-0.028,-0.031,0.432,0.308,6.772,6.639
+1069,15759,-0.132,0.127,0.149,-0.023,-0.074,-0.07,0.205,-0.13,0.146,-0.162,-0.161,0.311,0.125,9.497,7.063

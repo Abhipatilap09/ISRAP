@@ -1,0 +1,13 @@
+# method,split,station,seed  (one line per Slurm array task)
+linear,A,0032,0
+linear,A,0059,0
+linear,A,1069,0
+linear,B,0032,0
+linear,B,0059,0
+linear,B,1069,0
+kalman,A,0032,0
+kalman,A,0059,0
+kalman,A,1069,0
+kalman,B,0032,0
+kalman,B,0059,0
+kalman,B,1069,0

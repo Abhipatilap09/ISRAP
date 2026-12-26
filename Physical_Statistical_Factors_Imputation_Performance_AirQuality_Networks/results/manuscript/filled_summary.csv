@@ -1,0 +1,12 @@
+,BRITS,GRIN
+Naturally missing station-hours,2760.0,2760.0
+Statistically screened station-hours,727.0,727.0
+Total reconstructed station-hours,3487.0,3487.0
+"Change in two-year mean, Station 1",0.29516220543141714,0.26579244493985854
+"Change in two-year mean, Station 2",0.243272879048674,0.24778435704273694
+"Change in two-year mean, Station 3",0.14221342682454896,0.12905990775500165
+"Mean SD over runs, all reconstructed",0.3697350259651527,0.6859653118799216
+"Mean SD over runs, naturally missing",0.3177454127522475,0.6120420041081798
+"Mean SD over runs, statistically screened",0.5671096235822343,0.9666095064466439
+Negative reconstructed values (%),0.5448809865213651,0.08603383997705764
+Minimum reconstructed concentration,-0.925914008038954,-2.9130126670238488

@@ -1,0 +1,4 @@
+station,weekday_mean,weekend_mean,difference,difference_pct,mannwhitney_p
+0032,8.7082,8.6674,0.0408,0.4689,0.32
+0059,7.2868,7.0198,0.2671,3.6653,0.0405
+1069,9.0841,8.6619,0.4222,4.6473,0.0

@@ -1,0 +1,10 @@
+,Full data,±3 SD screened
+Hourly correlation between stations (r),0.72–0.77,0.70–0.75
+Daily-mean correlation between stations (r),0.92–0.96,0.94–0.95
+Variance shared with neighbour mean (R²),0.57–0.64,0.56–0.61
+Autocorrelation at 1 h,0.81–0.82,0.74–0.77
+Hours until autocorrelation < 0.5,6–14 h,5–9 h
+"Daily Spearman ρ, PM2.5 vs temperature",+0.31 to +0.51,+0.30 to +0.50
+"Daily Spearman ρ, PM2.5 vs dew point",+0.22 to +0.44,+0.21 to +0.43
+"Daily Spearman ρ, PM2.5 vs surface pressure",-0.38 to -0.26,-0.37 to -0.23
+"Daily Spearman ρ, PM2.5 vs v10",+0.30 to +0.44,+0.29 to +0.43

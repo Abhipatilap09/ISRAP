@@ -1,0 +1,676 @@
+station,variable,lag_h,spearman
+Station 1,Temperature,0,0.2603
+Station 1,Temperature,1,0.2297
+Station 1,Temperature,2,0.2028
+Station 1,Temperature,3,0.1822
+Station 1,Temperature,4,0.1671
+Station 1,Temperature,5,0.16
+Station 1,Temperature,6,0.1583
+Station 1,Temperature,7,0.1617
+Station 1,Temperature,8,0.1688
+Station 1,Temperature,9,0.1789
+Station 1,Temperature,10,0.1929
+Station 1,Temperature,11,0.2064
+Station 1,Temperature,12,0.2202
+Station 1,Temperature,13,0.2328
+Station 1,Temperature,14,0.2449
+Station 1,Temperature,15,0.2554
+Station 1,Temperature,16,0.2639
+Station 1,Temperature,17,0.2717
+Station 1,Temperature,18,0.2774
+Station 1,Temperature,19,0.2781
+Station 1,Temperature,20,0.2741
+Station 1,Temperature,21,0.2633
+Station 1,Temperature,22,0.2461
+Station 1,Temperature,23,0.2247
+Station 1,Temperature,24,0.1975
+Station 1,Dew point,0,0.2998
+Station 1,Dew point,1,0.3047
+Station 1,Dew point,2,0.3047
+Station 1,Dew point,3,0.3024
+Station 1,Dew point,4,0.2965
+Station 1,Dew point,5,0.287
+Station 1,Dew point,6,0.2763
+Station 1,Dew point,7,0.2648
+Station 1,Dew point,8,0.2521
+Station 1,Dew point,9,0.2393
+Station 1,Dew point,10,0.2259
+Station 1,Dew point,11,0.2121
+Station 1,Dew point,12,0.1985
+Station 1,Dew point,13,0.1845
+Station 1,Dew point,14,0.1709
+Station 1,Dew point,15,0.1589
+Station 1,Dew point,16,0.1489
+Station 1,Dew point,17,0.1407
+Station 1,Dew point,18,0.1362
+Station 1,Dew point,19,0.1358
+Station 1,Dew point,20,0.1385
+Station 1,Dew point,21,0.1444
+Station 1,Dew point,22,0.1528
+Station 1,Dew point,23,0.164
+Station 1,Dew point,24,0.1742
+Station 1,Relative humidity,0,0.0768
+Station 1,Relative humidity,1,0.1144
+Station 1,Relative humidity,2,0.1441
+Station 1,Relative humidity,3,0.1658
+Station 1,Relative humidity,4,0.1789
+Station 1,Relative humidity,5,0.1781
+Station 1,Relative humidity,6,0.1663
+Station 1,Relative humidity,7,0.1459
+Station 1,Relative humidity,8,0.1182
+Station 1,Relative humidity,9,0.0859
+Station 1,Relative humidity,10,0.0484
+Station 1,Relative humidity,11,0.0126
+Station 1,Relative humidity,12,-0.0207
+Station 1,Relative humidity,13,-0.0502
+Station 1,Relative humidity,14,-0.0758
+Station 1,Relative humidity,15,-0.0965
+Station 1,Relative humidity,16,-0.1135
+Station 1,Relative humidity,17,-0.129
+Station 1,Relative humidity,18,-0.1397
+Station 1,Relative humidity,19,-0.142
+Station 1,Relative humidity,20,-0.1378
+Station 1,Relative humidity,21,-0.1246
+Station 1,Relative humidity,22,-0.1026
+Station 1,Relative humidity,23,-0.0758
+Station 1,Relative humidity,24,-0.0404
+Station 1,Surface pressure,0,-0.181
+Station 1,Surface pressure,1,-0.1692
+Station 1,Surface pressure,2,-0.1636
+Station 1,Surface pressure,3,-0.164
+Station 1,Surface pressure,4,-0.1686
+Station 1,Surface pressure,5,-0.1745
+Station 1,Surface pressure,6,-0.1785
+Station 1,Surface pressure,7,-0.1791
+Station 1,Surface pressure,8,-0.1762
+Station 1,Surface pressure,9,-0.1705
+Station 1,Surface pressure,10,-0.1637
+Station 1,Surface pressure,11,-0.1583
+Station 1,Surface pressure,12,-0.1548
+Station 1,Surface pressure,13,-0.153
+Station 1,Surface pressure,14,-0.1534
+Station 1,Surface pressure,15,-0.1548
+Station 1,Surface pressure,16,-0.1547
+Station 1,Surface pressure,17,-0.1514
+Station 1,Surface pressure,18,-0.1439
+Station 1,Surface pressure,19,-0.131
+Station 1,Surface pressure,20,-0.1127
+Station 1,Surface pressure,21,-0.0896
+Station 1,Surface pressure,22,-0.0649
+Station 1,Surface pressure,23,-0.0428
+Station 1,Surface pressure,24,-0.0258
+Station 1,Wind speed,0,-0.0729
+Station 1,Wind speed,1,-0.09
+Station 1,Wind speed,2,-0.1018
+Station 1,Wind speed,3,-0.1099
+Station 1,Wind speed,4,-0.1123
+Station 1,Wind speed,5,-0.1059
+Station 1,Wind speed,6,-0.0952
+Station 1,Wind speed,7,-0.0825
+Station 1,Wind speed,8,-0.0666
+Station 1,Wind speed,9,-0.0476
+Station 1,Wind speed,10,-0.0286
+Station 1,Wind speed,11,-0.0032
+Station 1,Wind speed,12,0.0188
+Station 1,Wind speed,13,0.0315
+Station 1,Wind speed,14,0.0374
+Station 1,Wind speed,15,0.0372
+Station 1,Wind speed,16,0.0304
+Station 1,Wind speed,17,0.0248
+Station 1,Wind speed,18,0.0165
+Station 1,Wind speed,19,0.0097
+Station 1,Wind speed,20,0.0049
+Station 1,Wind speed,21,-0.0013
+Station 1,Wind speed,22,-0.0037
+Station 1,Wind speed,23,-0.0034
+Station 1,Wind speed,24,-0.0095
+Station 1,u10 (eastward),0,-0.0128
+Station 1,u10 (eastward),1,-0.0097
+Station 1,u10 (eastward),2,-0.012
+Station 1,u10 (eastward),3,-0.0124
+Station 1,u10 (eastward),4,-0.0155
+Station 1,u10 (eastward),5,-0.0264
+Station 1,u10 (eastward),6,-0.0396
+Station 1,u10 (eastward),7,-0.0561
+Station 1,u10 (eastward),8,-0.0751
+Station 1,u10 (eastward),9,-0.0956
+Station 1,u10 (eastward),10,-0.118
+Station 1,u10 (eastward),11,-0.1424
+Station 1,u10 (eastward),12,-0.164
+Station 1,u10 (eastward),13,-0.1779
+Station 1,u10 (eastward),14,-0.1872
+Station 1,u10 (eastward),15,-0.1866
+Station 1,u10 (eastward),16,-0.1761
+Station 1,u10 (eastward),17,-0.1614
+Station 1,u10 (eastward),18,-0.1412
+Station 1,u10 (eastward),19,-0.1201
+Station 1,u10 (eastward),20,-0.096
+Station 1,u10 (eastward),21,-0.0706
+Station 1,u10 (eastward),22,-0.0494
+Station 1,u10 (eastward),23,-0.0342
+Station 1,u10 (eastward),24,-0.022
+Station 1,v10 (northward),0,0.2903
+Station 1,v10 (northward),1,0.2849
+Station 1,v10 (northward),2,0.2797
+Station 1,v10 (northward),3,0.2734
+Station 1,v10 (northward),4,0.2704
+Station 1,v10 (northward),5,0.2705
+Station 1,v10 (northward),6,0.2694
+Station 1,v10 (northward),7,0.2698
+Station 1,v10 (northward),8,0.2725
+Station 1,v10 (northward),9,0.2742
+Station 1,v10 (northward),10,0.2747
+Station 1,v10 (northward),11,0.2739
+Station 1,v10 (northward),12,0.2679
+Station 1,v10 (northward),13,0.2591
+Station 1,v10 (northward),14,0.2478
+Station 1,v10 (northward),15,0.2339
+Station 1,v10 (northward),16,0.2171
+Station 1,v10 (northward),17,0.1994
+Station 1,v10 (northward),18,0.1831
+Station 1,v10 (northward),19,0.1703
+Station 1,v10 (northward),20,0.1587
+Station 1,v10 (northward),21,0.1477
+Station 1,v10 (northward),22,0.1408
+Station 1,v10 (northward),23,0.1343
+Station 1,v10 (northward),24,0.1253
+Station 1,Boundary-layer height,0,0.067
+Station 1,Boundary-layer height,1,0.0002
+Station 1,Boundary-layer height,2,-0.0442
+Station 1,Boundary-layer height,3,-0.065
+Station 1,Boundary-layer height,4,-0.07
+Station 1,Boundary-layer height,5,-0.0654
+Station 1,Boundary-layer height,6,-0.0536
+Station 1,Boundary-layer height,7,-0.0386
+Station 1,Boundary-layer height,8,-0.0207
+Station 1,Boundary-layer height,9,0.0003
+Station 1,Boundary-layer height,10,0.0195
+Station 1,Boundary-layer height,11,0.0358
+Station 1,Boundary-layer height,12,0.0457
+Station 1,Boundary-layer height,13,0.0567
+Station 1,Boundary-layer height,14,0.0711
+Station 1,Boundary-layer height,15,0.0917
+Station 1,Boundary-layer height,16,0.1208
+Station 1,Boundary-layer height,17,0.1541
+Station 1,Boundary-layer height,18,0.1814
+Station 1,Boundary-layer height,19,0.2033
+Station 1,Boundary-layer height,20,0.2182
+Station 1,Boundary-layer height,21,0.2168
+Station 1,Boundary-layer height,22,0.2024
+Station 1,Boundary-layer height,23,0.17
+Station 1,Boundary-layer height,24,0.1132
+Station 1,Precipitation,0,0.0237
+Station 1,Precipitation,1,0.0226
+Station 1,Precipitation,2,0.0113
+Station 1,Precipitation,3,0.0054
+Station 1,Precipitation,4,0.0002
+Station 1,Precipitation,5,-0.0043
+Station 1,Precipitation,6,-0.0124
+Station 1,Precipitation,7,-0.0264
+Station 1,Precipitation,8,-0.0357
+Station 1,Precipitation,9,-0.0491
+Station 1,Precipitation,10,-0.0581
+Station 1,Precipitation,11,-0.0694
+Station 1,Precipitation,12,-0.0784
+Station 1,Precipitation,13,-0.0862
+Station 1,Precipitation,14,-0.0908
+Station 1,Precipitation,15,-0.091
+Station 1,Precipitation,16,-0.0833
+Station 1,Precipitation,17,-0.0789
+Station 1,Precipitation,18,-0.0753
+Station 1,Precipitation,19,-0.0685
+Station 1,Precipitation,20,-0.0617
+Station 1,Precipitation,21,-0.0559
+Station 1,Precipitation,22,-0.0516
+Station 1,Precipitation,23,-0.0487
+Station 1,Precipitation,24,-0.0488
+Station 2,Temperature,0,0.3486
+Station 2,Temperature,1,0.3293
+Station 2,Temperature,2,0.3148
+Station 2,Temperature,3,0.3018
+Station 2,Temperature,4,0.2926
+Station 2,Temperature,5,0.2869
+Station 2,Temperature,6,0.2826
+Station 2,Temperature,7,0.2799
+Station 2,Temperature,8,0.2789
+Station 2,Temperature,9,0.2809
+Station 2,Temperature,10,0.2857
+Station 2,Temperature,11,0.2934
+Station 2,Temperature,12,0.3033
+Station 2,Temperature,13,0.3132
+Station 2,Temperature,14,0.3204
+Station 2,Temperature,15,0.3259
+Station 2,Temperature,16,0.3286
+Station 2,Temperature,17,0.3302
+Station 2,Temperature,18,0.3314
+Station 2,Temperature,19,0.3304
+Station 2,Temperature,20,0.3279
+Station 2,Temperature,21,0.321
+Station 2,Temperature,22,0.3124
+Station 2,Temperature,23,0.3013
+Station 2,Temperature,24,0.286
+Station 2,Dew point,0,0.3599
+Station 2,Dew point,1,0.3645
+Station 2,Dew point,2,0.367
+Station 2,Dew point,3,0.3668
+Station 2,Dew point,4,0.3646
+Station 2,Dew point,5,0.3626
+Station 2,Dew point,6,0.3584
+Station 2,Dew point,7,0.3524
+Station 2,Dew point,8,0.3443
+Station 2,Dew point,9,0.3351
+Station 2,Dew point,10,0.3253
+Station 2,Dew point,11,0.3158
+Station 2,Dew point,12,0.3058
+Station 2,Dew point,13,0.2956
+Station 2,Dew point,14,0.2851
+Station 2,Dew point,15,0.2747
+Station 2,Dew point,16,0.2657
+Station 2,Dew point,17,0.2576
+Station 2,Dew point,18,0.251
+Station 2,Dew point,19,0.2469
+Station 2,Dew point,20,0.2433
+Station 2,Dew point,21,0.243
+Station 2,Dew point,22,0.2444
+Station 2,Dew point,23,0.2487
+Station 2,Dew point,24,0.2545
+Station 2,Relative humidity,0,0.0667
+Station 2,Relative humidity,1,0.0928
+Station 2,Relative humidity,2,0.1108
+Station 2,Relative humidity,3,0.1249
+Station 2,Relative humidity,4,0.131
+Station 2,Relative humidity,5,0.1315
+Station 2,Relative humidity,6,0.1268
+Station 2,Relative humidity,7,0.1196
+Station 2,Relative humidity,8,0.1087
+Station 2,Relative humidity,9,0.0943
+Station 2,Relative humidity,10,0.0739
+Station 2,Relative humidity,11,0.0515
+Station 2,Relative humidity,12,0.0268
+Station 2,Relative humidity,13,0.0029
+Station 2,Relative humidity,14,-0.0159
+Station 2,Relative humidity,15,-0.0311
+Station 2,Relative humidity,16,-0.0418
+Station 2,Relative humidity,17,-0.0504
+Station 2,Relative humidity,18,-0.0582
+Station 2,Relative humidity,19,-0.0625
+Station 2,Relative humidity,20,-0.0644
+Station 2,Relative humidity,21,-0.059
+Station 2,Relative humidity,22,-0.0506
+Station 2,Relative humidity,23,-0.038
+Station 2,Relative humidity,24,-0.0181
+Station 2,Surface pressure,0,-0.2654
+Station 2,Surface pressure,1,-0.2577
+Station 2,Surface pressure,2,-0.2525
+Station 2,Surface pressure,3,-0.2494
+Station 2,Surface pressure,4,-0.2493
+Station 2,Surface pressure,5,-0.2501
+Station 2,Surface pressure,6,-0.2508
+Station 2,Surface pressure,7,-0.2507
+Station 2,Surface pressure,8,-0.2497
+Station 2,Surface pressure,9,-0.2471
+Station 2,Surface pressure,10,-0.2434
+Station 2,Surface pressure,11,-0.2399
+Station 2,Surface pressure,12,-0.2367
+Station 2,Surface pressure,13,-0.234
+Station 2,Surface pressure,14,-0.2311
+Station 2,Surface pressure,15,-0.2283
+Station 2,Surface pressure,16,-0.2252
+Station 2,Surface pressure,17,-0.2202
+Station 2,Surface pressure,18,-0.2139
+Station 2,Surface pressure,19,-0.206
+Station 2,Surface pressure,20,-0.1954
+Station 2,Surface pressure,21,-0.183
+Station 2,Surface pressure,22,-0.1689
+Station 2,Surface pressure,23,-0.1548
+Station 2,Surface pressure,24,-0.1426
+Station 2,Wind speed,0,-0.0168
+Station 2,Wind speed,1,-0.0289
+Station 2,Wind speed,2,-0.0353
+Station 2,Wind speed,3,-0.0399
+Station 2,Wind speed,4,-0.0388
+Station 2,Wind speed,5,-0.0356
+Station 2,Wind speed,6,-0.0296
+Station 2,Wind speed,7,-0.0203
+Station 2,Wind speed,8,-0.0105
+Station 2,Wind speed,9,0.0005
+Station 2,Wind speed,10,0.0103
+Station 2,Wind speed,11,0.0237
+Station 2,Wind speed,12,0.037
+Station 2,Wind speed,13,0.0492
+Station 2,Wind speed,14,0.0574
+Station 2,Wind speed,15,0.0604
+Station 2,Wind speed,16,0.0572
+Station 2,Wind speed,17,0.0556
+Station 2,Wind speed,18,0.0531
+Station 2,Wind speed,19,0.0489
+Station 2,Wind speed,20,0.0439
+Station 2,Wind speed,21,0.0369
+Station 2,Wind speed,22,0.028
+Station 2,Wind speed,23,0.0241
+Station 2,Wind speed,24,0.0255
+Station 2,u10 (eastward),0,-0.0464
+Station 2,u10 (eastward),1,-0.0449
+Station 2,u10 (eastward),2,-0.0443
+Station 2,u10 (eastward),3,-0.0439
+Station 2,u10 (eastward),4,-0.0444
+Station 2,u10 (eastward),5,-0.0495
+Station 2,u10 (eastward),6,-0.0583
+Station 2,u10 (eastward),7,-0.0679
+Station 2,u10 (eastward),8,-0.0791
+Station 2,u10 (eastward),9,-0.0923
+Station 2,u10 (eastward),10,-0.1055
+Station 2,u10 (eastward),11,-0.1188
+Station 2,u10 (eastward),12,-0.1322
+Station 2,u10 (eastward),13,-0.1414
+Station 2,u10 (eastward),14,-0.15
+Station 2,u10 (eastward),15,-0.1519
+Station 2,u10 (eastward),16,-0.1464
+Station 2,u10 (eastward),17,-0.1418
+Station 2,u10 (eastward),18,-0.1351
+Station 2,u10 (eastward),19,-0.1277
+Station 2,u10 (eastward),20,-0.1171
+Station 2,u10 (eastward),21,-0.1015
+Station 2,u10 (eastward),22,-0.0836
+Station 2,u10 (eastward),23,-0.0712
+Station 2,u10 (eastward),24,-0.0657
+Station 2,v10 (northward),0,0.2955
+Station 2,v10 (northward),1,0.2997
+Station 2,v10 (northward),2,0.3032
+Station 2,v10 (northward),3,0.305
+Station 2,v10 (northward),4,0.308
+Station 2,v10 (northward),5,0.3102
+Station 2,v10 (northward),6,0.3113
+Station 2,v10 (northward),7,0.3117
+Station 2,v10 (northward),8,0.312
+Station 2,v10 (northward),9,0.312
+Station 2,v10 (northward),10,0.3115
+Station 2,v10 (northward),11,0.3091
+Station 2,v10 (northward),12,0.3051
+Station 2,v10 (northward),13,0.2998
+Station 2,v10 (northward),14,0.292
+Station 2,v10 (northward),15,0.281
+Station 2,v10 (northward),16,0.2679
+Station 2,v10 (northward),17,0.2548
+Station 2,v10 (northward),18,0.2418
+Station 2,v10 (northward),19,0.2309
+Station 2,v10 (northward),20,0.2203
+Station 2,v10 (northward),21,0.2104
+Station 2,v10 (northward),22,0.2025
+Station 2,v10 (northward),23,0.1962
+Station 2,v10 (northward),24,0.1945
+Station 2,Boundary-layer height,0,0.1167
+Station 2,Boundary-layer height,1,0.0778
+Station 2,Boundary-layer height,2,0.0504
+Station 2,Boundary-layer height,3,0.0364
+Station 2,Boundary-layer height,4,0.0349
+Station 2,Boundary-layer height,5,0.0323
+Station 2,Boundary-layer height,6,0.0312
+Station 2,Boundary-layer height,7,0.033
+Station 2,Boundary-layer height,8,0.0397
+Station 2,Boundary-layer height,9,0.0496
+Station 2,Boundary-layer height,10,0.0617
+Station 2,Boundary-layer height,11,0.0755
+Station 2,Boundary-layer height,12,0.0893
+Station 2,Boundary-layer height,13,0.1032
+Station 2,Boundary-layer height,14,0.1148
+Station 2,Boundary-layer height,15,0.1301
+Station 2,Boundary-layer height,16,0.1472
+Station 2,Boundary-layer height,17,0.1629
+Station 2,Boundary-layer height,18,0.1758
+Station 2,Boundary-layer height,19,0.1837
+Station 2,Boundary-layer height,20,0.1875
+Station 2,Boundary-layer height,21,0.1883
+Station 2,Boundary-layer height,22,0.1794
+Station 2,Boundary-layer height,23,0.1652
+Station 2,Boundary-layer height,24,0.1435
+Station 2,Precipitation,0,0.0223
+Station 2,Precipitation,1,0.022
+Station 2,Precipitation,2,0.0138
+Station 2,Precipitation,3,0.0112
+Station 2,Precipitation,4,0.0102
+Station 2,Precipitation,5,0.0051
+Station 2,Precipitation,6,-0.0015
+Station 2,Precipitation,7,-0.012
+Station 2,Precipitation,8,-0.0197
+Station 2,Precipitation,9,-0.0281
+Station 2,Precipitation,10,-0.038
+Station 2,Precipitation,11,-0.0435
+Station 2,Precipitation,12,-0.048
+Station 2,Precipitation,13,-0.0556
+Station 2,Precipitation,14,-0.0575
+Station 2,Precipitation,15,-0.0639
+Station 2,Precipitation,16,-0.0614
+Station 2,Precipitation,17,-0.0603
+Station 2,Precipitation,18,-0.0602
+Station 2,Precipitation,19,-0.0541
+Station 2,Precipitation,20,-0.0519
+Station 2,Precipitation,21,-0.0518
+Station 2,Precipitation,22,-0.0496
+Station 2,Precipitation,23,-0.0453
+Station 2,Precipitation,24,-0.0475
+Station 3,Temperature,0,0.1434
+Station 3,Temperature,1,0.0959
+Station 3,Temperature,2,0.0593
+Station 3,Temperature,3,0.034
+Station 3,Temperature,4,0.0215
+Station 3,Temperature,5,0.0202
+Station 3,Temperature,6,0.0272
+Station 3,Temperature,7,0.0427
+Station 3,Temperature,8,0.0666
+Station 3,Temperature,9,0.1006
+Station 3,Temperature,10,0.1387
+Station 3,Temperature,11,0.178
+Station 3,Temperature,12,0.2154
+Station 3,Temperature,13,0.2485
+Station 3,Temperature,14,0.2748
+Station 3,Temperature,15,0.2944
+Station 3,Temperature,16,0.3078
+Station 3,Temperature,17,0.3137
+Station 3,Temperature,18,0.3109
+Station 3,Temperature,19,0.297
+Station 3,Temperature,20,0.2725
+Station 3,Temperature,21,0.2373
+Station 3,Temperature,22,0.1949
+Station 3,Temperature,23,0.147
+Station 3,Temperature,24,0.0993
+Station 3,Dew point,0,0.2461
+Station 3,Dew point,1,0.2559
+Station 3,Dew point,2,0.2605
+Station 3,Dew point,3,0.2604
+Station 3,Dew point,4,0.2553
+Station 3,Dew point,5,0.2458
+Station 3,Dew point,6,0.2333
+Station 3,Dew point,7,0.2179
+Station 3,Dew point,8,0.2002
+Station 3,Dew point,9,0.1819
+Station 3,Dew point,10,0.1632
+Station 3,Dew point,11,0.145
+Station 3,Dew point,12,0.1265
+Station 3,Dew point,13,0.11
+Station 3,Dew point,14,0.095
+Station 3,Dew point,15,0.0832
+Station 3,Dew point,16,0.0745
+Station 3,Dew point,17,0.0714
+Station 3,Dew point,18,0.0725
+Station 3,Dew point,19,0.079
+Station 3,Dew point,20,0.09
+Station 3,Dew point,21,0.1067
+Station 3,Dew point,22,0.1267
+Station 3,Dew point,23,0.1452
+Station 3,Dew point,24,0.1594
+Station 3,Relative humidity,0,0.1451
+Station 3,Relative humidity,1,0.2108
+Station 3,Relative humidity,2,0.2582
+Station 3,Relative humidity,3,0.2874
+Station 3,Relative humidity,4,0.2956
+Station 3,Relative humidity,5,0.2839
+Station 3,Relative humidity,6,0.2584
+Station 3,Relative humidity,7,0.2197
+Station 3,Relative humidity,8,0.1689
+Station 3,Relative humidity,9,0.1051
+Station 3,Relative humidity,10,0.0359
+Station 3,Relative humidity,11,-0.0315
+Station 3,Relative humidity,12,-0.0929
+Station 3,Relative humidity,13,-0.1449
+Station 3,Relative humidity,14,-0.1854
+Station 3,Relative humidity,15,-0.2145
+Station 3,Relative humidity,16,-0.235
+Station 3,Relative humidity,17,-0.2447
+Station 3,Relative humidity,18,-0.2423
+Station 3,Relative humidity,19,-0.223
+Station 3,Relative humidity,20,-0.1894
+Station 3,Relative humidity,21,-0.1392
+Station 3,Relative humidity,22,-0.0776
+Station 3,Relative humidity,23,-0.0093
+Station 3,Relative humidity,24,0.0581
+Station 3,Surface pressure,0,-0.0972
+Station 3,Surface pressure,1,-0.0899
+Station 3,Surface pressure,2,-0.0916
+Station 3,Surface pressure,3,-0.0997
+Station 3,Surface pressure,4,-0.1127
+Station 3,Surface pressure,5,-0.1262
+Station 3,Surface pressure,6,-0.1389
+Station 3,Surface pressure,7,-0.1485
+Station 3,Surface pressure,8,-0.1554
+Station 3,Surface pressure,9,-0.16
+Station 3,Surface pressure,10,-0.1643
+Station 3,Surface pressure,11,-0.1688
+Station 3,Surface pressure,12,-0.1734
+Station 3,Surface pressure,13,-0.1783
+Station 3,Surface pressure,14,-0.1814
+Station 3,Surface pressure,15,-0.1823
+Station 3,Surface pressure,16,-0.1774
+Station 3,Surface pressure,17,-0.1662
+Station 3,Surface pressure,18,-0.1482
+Station 3,Surface pressure,19,-0.1237
+Station 3,Surface pressure,20,-0.0927
+Station 3,Surface pressure,21,-0.0594
+Station 3,Surface pressure,22,-0.028
+Station 3,Surface pressure,23,-0.0027
+Station 3,Surface pressure,24,0.0139
+Station 3,Wind speed,0,-0.1318
+Station 3,Wind speed,1,-0.151
+Station 3,Wind speed,2,-0.1621
+Station 3,Wind speed,3,-0.1639
+Station 3,Wind speed,4,-0.1542
+Station 3,Wind speed,5,-0.1342
+Station 3,Wind speed,6,-0.1076
+Station 3,Wind speed,7,-0.0775
+Station 3,Wind speed,8,-0.0477
+Station 3,Wind speed,9,-0.0173
+Station 3,Wind speed,10,0.011
+Station 3,Wind speed,11,0.0399
+Station 3,Wind speed,12,0.0626
+Station 3,Wind speed,13,0.0736
+Station 3,Wind speed,14,0.077
+Station 3,Wind speed,15,0.0696
+Station 3,Wind speed,16,0.0603
+Station 3,Wind speed,17,0.0516
+Station 3,Wind speed,18,0.0389
+Station 3,Wind speed,19,0.0253
+Station 3,Wind speed,20,0.0102
+Station 3,Wind speed,21,-0.0025
+Station 3,Wind speed,22,-0.0113
+Station 3,Wind speed,23,-0.0207
+Station 3,Wind speed,24,-0.0354
+Station 3,u10 (eastward),0,0.1271
+Station 3,u10 (eastward),1,0.1288
+Station 3,u10 (eastward),2,0.1229
+Station 3,u10 (eastward),3,0.1131
+Station 3,u10 (eastward),4,0.0926
+Station 3,u10 (eastward),5,0.0631
+Station 3,u10 (eastward),6,0.0278
+Station 3,u10 (eastward),7,-0.0148
+Station 3,u10 (eastward),8,-0.058
+Station 3,u10 (eastward),9,-0.0998
+Station 3,u10 (eastward),10,-0.137
+Station 3,u10 (eastward),11,-0.1707
+Station 3,u10 (eastward),12,-0.1966
+Station 3,u10 (eastward),13,-0.2097
+Station 3,u10 (eastward),14,-0.2099
+Station 3,u10 (eastward),15,-0.1963
+Station 3,u10 (eastward),16,-0.1748
+Station 3,u10 (eastward),17,-0.1456
+Station 3,u10 (eastward),18,-0.1091
+Station 3,u10 (eastward),19,-0.0687
+Station 3,u10 (eastward),20,-0.0269
+Station 3,u10 (eastward),21,0.0089
+Station 3,u10 (eastward),22,0.0382
+Station 3,u10 (eastward),23,0.0612
+Station 3,u10 (eastward),24,0.0766
+Station 3,v10 (northward),0,0.1491
+Station 3,v10 (northward),1,0.148
+Station 3,v10 (northward),2,0.149
+Station 3,v10 (northward),3,0.1526
+Station 3,v10 (northward),4,0.1617
+Station 3,v10 (northward),5,0.174
+Station 3,v10 (northward),6,0.1867
+Station 3,v10 (northward),7,0.1996
+Station 3,v10 (northward),8,0.2116
+Station 3,v10 (northward),9,0.2217
+Station 3,v10 (northward),10,0.2294
+Station 3,v10 (northward),11,0.2341
+Station 3,v10 (northward),12,0.2327
+Station 3,v10 (northward),13,0.2247
+Station 3,v10 (northward),14,0.212
+Station 3,v10 (northward),15,0.194
+Station 3,v10 (northward),16,0.1754
+Station 3,v10 (northward),17,0.1565
+Station 3,v10 (northward),18,0.1361
+Station 3,v10 (northward),19,0.1177
+Station 3,v10 (northward),20,0.101
+Station 3,v10 (northward),21,0.087
+Station 3,v10 (northward),22,0.0764
+Station 3,v10 (northward),23,0.0654
+Station 3,v10 (northward),24,0.0527
+Station 3,Boundary-layer height,0,-0.0231
+Station 3,Boundary-layer height,1,-0.1111
+Station 3,Boundary-layer height,2,-0.1742
+Station 3,Boundary-layer height,3,-0.21
+Station 3,Boundary-layer height,4,-0.2246
+Station 3,Boundary-layer height,5,-0.2251
+Station 3,Boundary-layer height,6,-0.2107
+Station 3,Boundary-layer height,7,-0.1835
+Station 3,Boundary-layer height,8,-0.1474
+Station 3,Boundary-layer height,9,-0.1041
+Station 3,Boundary-layer height,10,-0.0596
+Station 3,Boundary-layer height,11,-0.0151
+Station 3,Boundary-layer height,12,0.0316
+Station 3,Boundary-layer height,13,0.0821
+Station 3,Boundary-layer height,14,0.1346
+Station 3,Boundary-layer height,15,0.1865
+Station 3,Boundary-layer height,16,0.2382
+Station 3,Boundary-layer height,17,0.2797
+Station 3,Boundary-layer height,18,0.3074
+Station 3,Boundary-layer height,19,0.3169
+Station 3,Boundary-layer height,20,0.3071
+Station 3,Boundary-layer height,21,0.2724
+Station 3,Boundary-layer height,22,0.2164
+Station 3,Boundary-layer height,23,0.1368
+Station 3,Boundary-layer height,24,0.0456
+Station 3,Precipitation,0,0.0312
+Station 3,Precipitation,1,0.0224
+Station 3,Precipitation,2,0.0132
+Station 3,Precipitation,3,0.0119
+Station 3,Precipitation,4,0.0016
+Station 3,Precipitation,5,-0.007
+Station 3,Precipitation,6,-0.0226
+Station 3,Precipitation,7,-0.0318
+Station 3,Precipitation,8,-0.0439
+Station 3,Precipitation,9,-0.0609
+Station 3,Precipitation,10,-0.0777
+Station 3,Precipitation,11,-0.0873
+Station 3,Precipitation,12,-0.0959
+Station 3,Precipitation,13,-0.1008
+Station 3,Precipitation,14,-0.0961
+Station 3,Precipitation,15,-0.0849
+Station 3,Precipitation,16,-0.0707
+Station 3,Precipitation,17,-0.0598
+Station 3,Precipitation,18,-0.0428
+Station 3,Precipitation,19,-0.0291
+Station 3,Precipitation,20,-0.0133
+Station 3,Precipitation,21,-0.0066
+Station 3,Precipitation,22,0.0003
+Station 3,Precipitation,23,0.002
+Station 3,Precipitation,24,-0.0034

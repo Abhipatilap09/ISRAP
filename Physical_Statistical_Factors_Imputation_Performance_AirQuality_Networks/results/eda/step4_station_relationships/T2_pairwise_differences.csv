@@ -1,0 +1,4 @@
+pair,distance_mi,mean_difference_a_minus_b,median_difference,mean_absolute_difference,rmse_difference,pct_hours_within_3ugm3,pct_hours_within_5ugm3
+0032–1069,13.8,-0.17,0.0,3.18,4.23,63.51,83.48
+0059–1069,18.2,-1.59,-1.5,3.58,4.73,53.87,75.15
+0032–0059,24.9,1.46,1.5,3.38,4.45,55.72,78.4

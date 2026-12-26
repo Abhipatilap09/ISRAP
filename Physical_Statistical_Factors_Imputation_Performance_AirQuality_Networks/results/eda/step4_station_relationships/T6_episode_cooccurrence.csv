@@ -1,0 +1,4 @@
+station,P90_ugm3,episode_hours,pct_with_0059_also_above_P90,pct_with_1069_also_above_P90,pct_with_both_neighbours_above_P90,pct_with_neither_above_P75,pct_with_0032_also_above_P90
+0032,16.0,1864,62.3,61.2,49.1,5.2,
+0059,14.1,1717,,61.5,54.4,6.4,69.0
+1069,17.0,1704,61.8,,54.6,8.3,68.0

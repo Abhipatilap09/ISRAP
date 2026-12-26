@@ -1,0 +1,7 @@
+# method,split,station,seed  (one line per Slurm array task)
+regression,A,0032,0
+regression,A,0059,0
+regression,A,1069,0
+regression,B,0032,0
+regression,B,0059,0
+regression,B,1069,0

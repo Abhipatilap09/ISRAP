@@ -1,0 +1,7 @@
+station,window,n_gaps,mean_window,station_mean,station_median,pct_windows_above_station_P90,mannwhitney_p_vs_all_hours
+0032,3 h before gap,162,14.187,8.26,7.0,40.123,0.0
+0032,3 h after gap,162,13.23,8.26,7.0,40.741,0.0
+0059,3 h before gap,153,14.666,6.796,5.8,53.595,0.0
+0059,3 h after gap,153,14.838,6.796,5.8,53.595,0.0
+1069,3 h before gap,132,15.752,8.598,8.0,42.424,0.0
+1069,3 h after gap,131,14.972,8.598,8.0,42.748,0.0

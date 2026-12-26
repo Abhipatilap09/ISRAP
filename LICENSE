@@ -1,0 +1,46 @@
+This repository contains code, and data and results. They are licensed separately.
+
+==============================================================================
+1. Code (all *.py, *.ipynb, *.sbatch files and other source code): MIT License
+==============================================================================
+
+Copyright (c) 2026 Abhishek Patil, Kiran Bhaganagar, Ke Yang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+2. Data, results and figures (*.csv, *.png and documentation): CC BY 4.0
+==============================================================================
+
+Copyright (c) 2026 Abhishek Patil, Kiran Bhaganagar, Ke Yang
+
+Licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. You may share and
+adapt the material for any purpose, provided that you give appropriate credit
+(cite the paper listed in the project's CITATION.cff), provide a link to the
+licence, and indicate if changes were made.
+
+Third-party data contained in the datasets:
+- PM2.5 observations: U.S. Environmental Protection Agency, Air Quality System
+  (AQS). U.S. public domain.
+- Meteorology: Copernicus Climate Change Service (C3S), ERA5 hourly data on
+  single levels, doi:10.24381/cds.adbb2d47. Contains modified Copernicus
+  Climate Change Service information (2022-2023). Neither the European
+  Commission nor ECMWF is responsible for any use that may be made of the
+  Copernicus information or data it contains.
